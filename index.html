@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Рождеством, Мама!</title>
+    <style>
+        /* Подключаем красивый шрифт */
+        @import url('https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Зимний градиентный фон */
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            font-family: 'Montserrat', sans-serif;
+            overflow: hidden;
+            color: #fff;
+        }
+
+        /* Карточка с поздравлением */
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 450px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1.5s ease-out;
+            position: relative;
+            z-index: 10;
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        h1 {
+            font-family: 'Marck Script', cursive;
+            font-size: 42px;
+            color: #ffd700; /* Золотой цвет */
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(255, 215, 0, 0.3);
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            color: #f0f4f8;
+        }
+
+        .signature {
+            font-family: 'Marck Script', cursive;
+            font-size: 28px;
+            color: #ffd700;
+        }
+
+        /* Анимация появления */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Анимация покачивания ёлочки */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon">🎄✨</div>
+        <h1>С Рождеством, мамочка!</h1>
+        <p>
+            Пусть этот светлый праздник принесет в наш дом еще больше тепла, уюта и радости. 
+            Спасибо тебе за твою бесконечную любовь, заботу и поддержку. 
+            Желаю тебе крепкого здоровья, душевного спокойствия и чтобы каждый твой день был наполнен улыбками!
+        </p>
+        <div class="signature">С любовью, твой ребенок ❤️</div>
+    </div>
+
+</body>
+</html>
